@@ -31,7 +31,7 @@ Star schema modeling
 
 ## Analysis
 [Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMzEyNzc0Y2UtOTVlYi00MWVjLWEwOWUtNDRiNjAzMTM5MGE5IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
-Dashboard views
+### Dashboard views
 - Finance
 <p align="center">
   <img width="1338" height="751" alt="image" src="https://github.com/user-attachments/assets/eb2b8787-1f2c-4e78-99bb-dc4c9d04a6dd" />
