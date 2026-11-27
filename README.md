@@ -30,7 +30,7 @@ Star schema modeling
 </p>
 
 ## Analysis
-[Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMzEyNzc0Y2UtOTVlYi00MWVjLWEwOWUtNDRiNjAzMTM5MGE5IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
+[Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiM2JkYTRlZWEtMzVkMS00ZjhmLWFkYTEtY2Q3ZDU3ZDFmNWIzIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
 ### Dashboard views
 - Finance
 <p align="center">
